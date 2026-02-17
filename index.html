@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚌 Express Bus - O'zbekistonning №1 Bus Xizmati</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    
+    <div class="mega-loader">
+        <div class="loader-bus">🚌</div>
+        <div class="loader-text">Yuklanmoqda...</div>
+    </div>
+
+   
+    <header class="mega-header">
+        <div class="top-banner">
+            🎉 MAXSUS AKSIYA! 30% chegirma! Promokod: SPRING30 🎉
+        </div>
+        <div class="container">
+            <nav class="main-nav">
+                <div class="mega-logo" onclick="showPage('home')">
+                    <span class="logo-icon"></span>
+                    <div class="logo-text">
+                        <h2>Express Bus</h2>
+                        <p>Premium Transport</p>
+                    </div>
+                </div>
+                <ul class="mega-menu">
+                    <li><a onclick="showPage('home')" class="active"> Bosh Sahifa</a></li>
+                    <li><a onclick="showPage('routes')">Yo'nalishlar</a></li>
+                    <li><a onclick="showPage('buses')"> Avtobuslar</a></li>
+                    <li><a onclick="showPage('food')"> Ovqat</a></li>
+                    <li><a onclick="showPage('books')"> Kitoblar</a></li>
+                    <li><a onclick="showPage('movies')"> Kinolar</a></li>
+                    <li><a onclick="showPage('staff')"> Xodimlar</a></li>
+                    <li><a onclick="showPage('contact')"> Aloqa</a></li>
+                </ul>
+                <button class="mega-btn" onclick="openLogin()">👤 Kirish</button>
+                <div class="hamburger" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <div class="gift-section">
+        <button class="gift-btn" onclick="showGift()">🎁</button>
+    </div>
+    <div id="home" class="page-section active">
+        <section class="mega-hero">
+            <div class="hero-content">
+                <div class="hero-badge">⭐ O'zbekistonning №1 Bus Xizmati ⭐</div>
+                <h1 class="hero-title">Sayohat Qiling - Zavqlaning!</h1>
+                <p class="hero-subtitle">Tez, Qulay, Xavfsiz va Arzon Narxlarda</p>
+                
+                <div class="hero-search">
+                    <div class="search-grid">
+                        <div class="search-field">
+                            <label>📍 Qayerdan</label>
+                            <input type="text" placeholder="Toshkent" value="Toshkent">
+                        </div>
+                        <div class="search-field">
+                            <label>🎯 Qayerga</label>
+                            <input type="text" placeholder="Samarqand">
+                        </div>
+                        <div class="search-field">
+                            <label>📅 Sana</label>
+                            <input type="date">
+                        </div>
+                    </div>
+                    <button class="search-btn" onclick="alert('🔍 Qidiruv boshlandi! Eng yaxshi narxlarni topmoqdamiz...')">
+                        🔍 Chipta Qidirish
+                    </button>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon">🏙️</div>
+                        <div class="stat-number">200+</div>
+                        <div class="stat-label">Shaharlar</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">🚌</div>
+                        <div class="stat-number">1000+</div>
+                        <div class="stat-label">Avtobuslar</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">👥</div>
+                        <div class="stat-number">15K+</div>
+                        <div class="stat-label">Yo'lovchi/Kun</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">⭐</div>
+                        <div class="stat-number">4.9</div>
+                        <div class="stat-label">Reyting</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">🕐</div>
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label">Xizmat</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">🔥 TOP YO'NALISHLAR</div>
+                    <h2 class="section-title">Mashhur Marshrutlar</h2>
+                    <p class="section-subtitle">Eng ko'p sayohat qilinadigan yo'nalishlar</p>
+                </div>
+
+                <div class="cards-grid">
+                    <div class="mega-card" onclick="showPage('routes')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800&h=500&fit=crop" alt="Samarqand">
+                            <div class="card-badge">🔥 TOP 1</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Toshkent → Samarqand</h3>
+                            <p class="card-desc">⏱ 4 soat | 📏 280 km | 🚌 20 reys/kun</p>
+                            <div class="card-price">70,000 so'm</div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); alert('✅ Chipta tanlandi!')">Chipta Olish</button>
+                                <button class="card-btn card-btn-outline">Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mega-card" onclick="showPage('routes')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1585222144170-86a4bb6c9b8d?w=800&h=500&fit=crop" alt="Buxoro">
+                            <div class="card-badge">⭐ TOP 2</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Toshkent → Buxoro</h3>
+                            <p class="card-desc">⏱ 7 soat | 📏 485 km | 🚌 15 reys/kun</p>
+                            <div class="card-price">115,000 so'm</div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); alert('✅ Chipta tanlandi!')">Chipta Olish</button>
+                                <button class="card-btn card-btn-outline">Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mega-card" onclick="showPage('routes')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1591768575398-dabe24a02228?w=800&h=500&fit=crop" alt="Farg'ona">
+                            <div class="card-badge">💎 TOP 3</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Toshkent → Farg'ona</h3>
+                            <p class="card-desc">⏱ 5 soat | 📏 320 km | 🚌 18 reys/kun</p>
+                            <div class="card-price">85,000 so'm</div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); alert('✅ Chipta tanlandi!')">Chipta Olish</button>
+                                <button class="card-btn card-btn-outline">Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <div id="food" class="page-section">
+        <div class="page-header">
+            <h1>🍽️ Ovqat Menyu</h1>
+            <p>Yo'lda mazali taomlar bilan sayohat qiling</p>
+        </div>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">🔥 Issiq Taomlar</div>
+                    <h2 class="section-title">Milliy va Jahon Oshxonasi</h2>
+                    <p class="section-subtitle">Har safar yangi tayyorlangan taomlar</p>
+                </div>
+
+                <div class="cards-grid">
+                    <div class="mega-card" onclick="showFoodModal('osh')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=800&h=500&fit=crop" alt="Osh">
+                            <div class="card-badge">🔥 №1</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">O'zbekcha Palov</h3>
+                            <p class="card-desc">Eng mazali milliy taom! Qo'y go'shti, sabzi va maxsus ziravor aralashmasi. 500g porsiya.</p>
+                            <div class="card-price">28,000 so'm</div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); addToCart('Palov', 28000)">🛒 Savatga</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mega-card" onclick="showFoodModal('burger')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800&h=500&fit=crop" alt="Burger">
+                            <div class="card-badge">🍔 Fast</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Mega Burger Set</h3>
+                            <p class="card-desc">Katta burger + kartoshka fri + kola. Tez tayyorlanadi va juda mazali!</p>
+                            <div class="card-price">24,000 so'm</div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); addToCart('Burger Set', 24000)">🛒 Savatga</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mega-card" onclick="showFoodModal('pizza')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&h=500&fit=crop" alt="Pizza">
+                            <div class="card-badge">🍕 Family</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Pizza 4 Pishloq</h3>
+                            <p class="card-desc">Mozzarella, cheddar, parmesan va gorgonzola. 35sm, 8 bo'lak. 4-5 kishilik.</p>
+                            <div class="card-price">42,000 so'm</div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); addToCart('Pizza', 42000)">🛒 Savatga</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mega-card" onclick="showFoodModal('salad')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800&h=500&fit=crop" alt="Salad">
+                            <div class="card-badge">🥗 Healthy</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Sezar Salat</h3>
+                            <p class="card-desc">Tovuq filesi, yangi ko'kat, pomidor va maxsus sous. Sog'lom va to'yimli.</p>
+                            <div class="card-price">22,000 so'm</div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); addToCart('Sezar Salat', 22000)">🛒 Savatga</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mega-card" onclick="showFoodModal('sushi')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=800&h=500&fit=crop" alt="Sushi">
+                            <div class="card-badge">🍱 Japan</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Sushi Set Premium</h3>
+                            <p class="card-desc">24 dona turli xil sushi. Yangi tayyorlangan. Imbir, vasabi va sous bilan.</p>
+                            <div class="card-price">65,000 so'm</div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); addToCart('Sushi Set', 65000)">🛒 Savatga</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mega-card" onclick="showFoodModal('shashlik')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=800&h=500&fit=crop" alt="Shashlik">
+                            <div class="card-badge">🥩 Premium</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Qo'y Shashlig'i</h3>
+                            <p class="card-desc">Yangi qo'y go'shtidan tayyorlangan. 4 ta shish. Non va salat bilan.</p>
+                            <div class="card-price">35,000 so'm</div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); addToCart('Shashlik', 35000)">🛒 Savatga</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <div id="routes" class="page-section">
+        <div class="page-header">
+            <h1>🗺️ Barcha Yo'nalishlar</h1>
+            <p>200+ shahar va viloyatga xizmat</p>
+        </div>
+        <section class="content-section">
+            <div class="container">
+                <h2 style="text-align: center; margin-bottom: 2rem;">Tez orada bu yerda barcha yo'nalishlar bo'ladi!</h2>
+            </div>
+        </section>
+    </div>
+
+    <div id="buses" class="page-section">
+        <div class="page-header">
+            <h1>🚌 Bizning Avtobuslar Parki</h1>
+            <p>1000+ zamonaviy va qulay avtobuslar - Har bir ehtiyoj uchun!</p>
+        </div>
+        <section class="content-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">💎 VIP PREMIUM</div>
+                    <h2 class="section-title">Lyuks Klasi Avtobuslar</h2>
+                    <p class="section-subtitle">Eng yuqori darajadagi qulaylik va xizmat</p>
+                </div>
+
+                <div class="cards-grid">
+                    <div class="mega-card" onclick="showBusModal('vip1')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?w=800&h=500&fit=crop" alt="Mercedes VIP">
+                            <div class="card-badge" style="background: linear-gradient(135deg, var(--gold), var(--orange));">👑 VIP</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Mercedes-Benz Tourismo</h3>
+                            <p class="card-desc">💺 32 o'rindiq | 📺 Shaxsiy ekranlar | ☕ Kofe bar | 🚽 Hojatxona | 📶 5G Wi-Fi | 🔌 220V rozetkalar</p>
+                            <div class="card-price">+60% <small>qo'shimcha</small></div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); alert('✅ VIP avtobus tanlandi!')">Tanlash</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mega-card" onclick="showBusModal('vip2')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=800&h=500&fit=crop&brightness=1.1" alt="Volvo VIP">
+                            <div class="card-badge" style="background: linear-gradient(135deg, var(--gold), var(--orange));">👑 VIP</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Volvo 9900 DD Luxury</h3>
+                            <p class="card-desc">💺 40 o'rindiq | 🛏️ Yotoq xonalar | 🍽️ Restoran | 💼 Biznes zona | 📺 Premium multimedia</p>
+                            <div class="card-price">+80% <small>qo'shimcha</small></div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); alert('✅ VIP avtobus tanlandi!')">Tanlash</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mega-card" onclick="showBusModal('vip3')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=800&h=500&fit=crop&sat=50&hue=30" alt="Scania VIP">
+                            <div class="card-badge" style="background: linear-gradient(135deg, var(--gold), var(--orange));">👑 VIP</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Scania Touring HD</h3>
+                            <p class="card-desc">💺 36 o'rindiq | 🎮 Gaming zone | 📚 Kutubxona | 🎵 Konsert audio | 🌟 Lyuks interer</p>
+                            <div class="card-price">+70% <small>qo'shimcha</small></div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); alert('✅ VIP avtobus tanlandi!')">Tanlash</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-header" style="margin-top: 5rem;">
+                    <div class="section-badge">⭐ STANDART</div>
+                    <h2 class="section-title">Standart Klasi</h2>
+                    <p class="section-subtitle">Optimal narx va sifat</p>
+                </div>
+
+                <div class="cards-grid">
+                    <div class="mega-card" onclick="showBusModal('std1')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=800&h=500&fit=crop&sat=-30" alt="Isuzu">
+                            <div class="card-badge" style="background: var(--blue);">⭐ Standart</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Isuzu Novo Ultra</h3>
+                            <p class="card-desc">💺 45 o'rindiq | ❄️ Konditsioner | 📶 Wi-Fi | 🔌 USB portlar | 📻 Audio tizim</p>
+                            <div class="card-price">Asosiy <small>narx</small></div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); alert('✅ Standart avtobus tanlandi!')">Tanlash</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mega-card" onclick="showBusModal('std2')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=800&h=500&fit=crop&sat=-50&brightness=1.05" alt="Yutong">
+                            <div class="card-badge" style="background: var(--blue);">⭐ Standart</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Yutong ZK6122H</h3>
+                            <p class="card-desc">💺 48 o'rindiq | ❄️ Climat control | 📶 Internet | 🔋 Zaryadlash | 🎵 Musiqa</p>
+                            <div class="card-price">Asosiy <small>narx</small></div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); alert('✅ Standart avtobus tanlandi!')">Tanlash</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mega-card" onclick="showBusModal('std3')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=800&h=500&fit=crop&sat=-40&contrast=1.1" alt="MAN">
+                            <div class="card-badge" style="background: var(--blue);">⭐ Standart</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">MAN Lion's Coach</h3>
+                            <p class="card-desc">💺 42 o'rindiq | 🪟 Panorama | ❄️ AC | 📶 Wi-Fi | 🛡️ GPS monitoring</p>
+                            <div class="card-price">Asosiy <small>narx</small></div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); alert('✅ Standart avtobus tanlandi!')">Tanlash</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-header" style="margin-top: 5rem;">
+                    <div class="section-badge">💰 EKONOM</div>
+                    <h2 class="section-title">Ekonom Klasi</h2>
+                    <p class="section-subtitle">Eng arzon narxlarda xavfsiz sayohat</p>
+                </div>
+
+                <div class="cards-grid">
+                    <div class="mega-card" onclick="showBusModal('eco1')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=800&h=500&fit=crop&sat=-100" alt="Hyundai">
+                            <div class="card-badge" style="background: var(--orange);">💰 Ekonom</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Hyundai Universe</h3>
+                            <p class="card-desc">💺 52 o'rindiq | ❄️ Konditsioner | 🔌 USB | 📻 Radio | 🛡️ Xavfsiz</p>
+                            <div class="card-price">-30% <small>arzonroq</small></div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); alert('✅ Ekonom avtobus tanlandi!')">Tanlash</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mega-card" onclick="showBusModal('eco2')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=800&h=500&fit=crop&sat=-90&brightness=0.95" alt="Daewoo">
+                            <div class="card-badge" style="background: var(--orange);">💰 Ekonom</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Daewoo BH120</h3>
+                            <p class="card-desc">💺 50 o'rindiq | ❄️ AC | 🔋 Zaryadlash | 🎵 Audio | 🚦 GPS</p>
+                            <div class="card-price">-25% <small>arzonroq</small></div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); alert('✅ Ekonom avtobus tanlandi!')">Tanlash</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mega-card" onclick="showBusModal('eco3')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=800&h=500&fit=crop&sat=-95&contrast=0.9" alt="King Long">
+                            <div class="card-badge" style="background: var(--orange);">💰 Ekonom</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">King Long XMQ6127</h3>
+                            <p class="card-desc">💺 55 o'rindiq | ❄️ Sovutgich | 🔌 USB | 📻 Musiqa | 🛡️ Monitoring</p>
+                            <div class="card-price">-35% <small>arzonroq</small></div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); alert('✅ Ekonom avtobus tanlandi!')">Tanlash</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div id="books" class="page-section">
+        <div class="page-header">
+            <h1>📚 Yo'ldagi Kitobxona</h1>
+            <p>1000+ kitob - Yo'lda o'qing, bilim oling va zavqlaning!</p>
+        </div>
+        <section class="content-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">🏆 BESTSELLER</div>
+                    <h2 class="section-title">Eng Ko'p O'qilgan Kitoblar</h2>
+                    <p class="section-subtitle">Dunyoning eng mashhur asarlari</p>
+                </div>
+
+                <div class="cards-grid">
+                    <div class="mega-card" onclick="showBookModal('book1')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=800&h=500&fit=crop" alt="Kitob">
+                            <div class="card-badge" style="background: var(--purple);">📖 Bestseller</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">O'tkan Kunlar</h3>
+                            <p class="card-desc">👤 Abdulla Qodiriy | 📄 450 bet | ⏱ 8 soat | 🏆 Klassika | O'zbek adabiyotining eng yaxshi asari</p>
+                            <div class="card-price">BEPUL <small>o'qish</small></div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); alert('📖 Kitob ochildi! O\'qishni boshlang!')">O'qishni Boshlash</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mega-card" onclick="showBookModal('book2')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=800&h=500&fit=crop" alt="Kitob">
+                            <div class="card-badge" style="background: var(--purple);">📖 Top</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Sariq Devni Minib</h3>
+                            <p class="card-desc">👤 Xudoyberdi To'xtaboyev | 📄 320 bet | ⏱ 6 soat | 🎭 Drama | Zamonaviy o'zbek proza</p>
+                            <div class="card-price">BEPUL <small>o'qish</small></div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); alert('📖 Kitob ochildi!')">O'qishni Boshlash</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mega-card" onclick="showBookModal('book3')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&h=500&fit=crop" alt="Kitob">
+                            <div class="card-badge" style="background: var(--purple);">📖 Hit</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Kecha va Kunduz</h3>
+                            <p class="card-desc">👤 Chingiz Aytmatov | 📄 380 bet | ⏱ 7 soat | 🌍 Jahon adabiyoti | O'zbek tilida</p>
+                            <div class="card-price">BEPUL <small>o'qish</small></div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); alert('📖 Kitob ochildi!')">O'qishni Boshlash</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mega-card" onclick="showBookModal('book4')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=800&h=500&fit=crop" alt="Kitob">
+                            <div class="card-badge" style="background: var(--red);">🔥 Yangi</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Atomic Habits</h3>
+                            <p class="card-desc">👤 James Clear | 📄 280 bet | ⏱ 5 soat | 🎯 Self-help | O'zingizni rivojlantiring</p>
+                            <div class="card-price">BEPUL <small>o'qish</small></div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); alert('📖 Kitob ochildi!')">O'qishni Boshlash</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mega-card" onclick="showBookModal('book5')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&h=500&fit=crop" alt="Kitob">
+                            <div class="card-badge" style="background: var(--blue);">💼 Biznes</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Rich Dad Poor Dad</h3>
+                            <p class="card-desc">👤 Robert Kiyosaki | 📄 350 bet | ⏱ 6.5 soat | 💰 Moliya | Boylik sirlari</p>
+                            <div class="card-price">BEPUL <small>o'qish</small></div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); alert('📖 Kitob ochildi!')">O'qishni Boshlash</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mega-card" onclick="showBookModal('book6')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=800&h=500&fit=crop" alt="Kitob">
+                            <div class="card-badge" style="background: var(--orange);">🎨 Fantastika</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">1984</h3>
+                            <p class="card-desc">👤 George Orwell | 📄 320 bet | ⏱ 6 soat | 🚀 Sci-Fi | Klassik fantastika</p>
+                            <div class="card-price">BEPUL <small>o'qish</small></div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); alert('📖 Kitob ochildi!')">O'qishni Boshlash</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-header" style="margin-top: 5rem;">
+                    <div class="section-badge">📚 KATEGORIYALAR</div>
+                    <h2 class="section-title">Janrlar Bo'yicha</h2>
+                    <p class="section-subtitle">O'zingizga yoqqan janrni tanlang</p>
+                </div>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 3rem;">
+                    <div style="background: linear-gradient(135deg, var(--purple), var(--pink)); padding: 3rem 2rem; border-radius: 25px; text-align: center; color: white; cursor: pointer; transition: all 0.3s;" onclick="alert('📚 Klassika bo\'limi ochilmoqda...')">
+                        <div style="font-size: 4rem; margin-bottom: 1rem;">📖</div>
+                        <h3 style="font-size: 1.8rem; margin-bottom: 0.5rem;">Klassika</h3>
+                        <p style="opacity: 0.9;">120+ kitob</p>
+                    </div>
+                    <div style="background: linear-gradient(135deg, var(--blue), var(--accent)); padding: 3rem 2rem; border-radius: 25px; text-align: center; color: white; cursor: pointer; transition: all 0.3s;" onclick="alert('💼 Biznes bo\'limi ochilmoqda...')">
+                        <div style="font-size: 4rem; margin-bottom: 1rem;">💼</div>
+                        <h3 style="font-size: 1.8rem; margin-bottom: 0.5rem;">Biznes</h3>
+                        <p style="opacity: 0.9;">85+ kitob</p>
+                    </div>
+                    <div style="background: linear-gradient(135deg, var(--orange), var(--red)); padding: 3rem 2rem; border-radius: 25px; text-align: center; color: white; cursor: pointer; transition: all 0.3s;" onclick="alert('🚀 Fantastika bo\'limi ochilmoqda...')">
+                        <div style="font-size: 4rem; margin-bottom: 1rem;">🚀</div>
+                        <h3 style="font-size: 1.8rem; margin-bottom: 0.5rem;">Fantastika</h3>
+                        <p style="opacity: 0.9;">95+ kitob</p>
+                    </div>
+                    <div style="background: linear-gradient(135deg, var(--primary), var(--accent)); padding: 3rem 2rem; border-radius: 25px; text-align: center; color: white; cursor: pointer; transition: all 0.3s;" onclick="alert('🎭 Drama bo\'limi ochilmoqda...')">
+                        <div style="font-size: 4rem; margin-bottom: 1rem;">🎭</div>
+                        <h3 style="font-size: 1.8rem; margin-bottom: 0.5rem;">Drama</h3>
+                        <p style="opacity: 0.9;">110+ kitob</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div id="movies" class="page-section">
+        <div class="page-header">
+            <h1>🎬 Yo'ldagi Kinoteatr</h1>
+            <p>500+ kino va serial - Yo'lda tomosha qiling va zavqlaning!</p>
+        </div>
+        <section class="content-section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">🔥 TOP KINOLAR</div>
+                    <h2 class="section-title">Eng Ko'p Tomosha Qilingan</h2>
+                    <p class="section-subtitle">2024-2026 yillarning eng yaxshi kinolari</p>
+                </div>
+
+                <div class="cards-grid">
+                    <div class="mega-card" onclick="showMovieModal('movie1')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1574267432644-f02b5a2cf2d7?w=800&h=500&fit=crop" alt="Kino">
+                            <div class="card-badge" style="background: linear-gradient(135deg, var(--red), var(--orange));">🔥 TOP 1</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Oppenheimer</h3>
+                            <p class="card-desc">🎭 Drama/Tarixiy | ⏱ 3 soat | ⭐ 8.9/10 | 🎬 Christopher Nolan | 2024 Oscar</p>
+                            <div class="card-price">BEPUL <small>tomosha</small></div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); alert('▶️ Kino boshlandi!')">▶️ Tomosha Qilish</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mega-card" onclick="showMovieModal('movie2')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=800&h=500&fit=crop" alt="Kino">
+                            <div class="card-badge" style="background: var(--blue);">🎬 Aksiya</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Mission Impossible 8</h3>
+                            <p class="card-desc">💥 Aksiya/Jangari | ⏱ 2.5 soat | ⭐ 8.5/10 | 🎬 Tom Cruise | Zo'r film!</p>
+                            <div class="card-price">BEPUL <small>tomosha</small></div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); alert('▶️ Kino boshlandi!')">▶️ Tomosha Qilish</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mega-card" onclick="showMovieModal('movie3')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=800&h=500&fit=crop" alt="Kino">
+                            <div class="card-badge" style="background: var(--purple);">🚀 Sci-Fi</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Dune: Part Two</h3>
+                            <p class="card-desc">🚀 Fantastika/Sarguzasht | ⏱ 2.8 soat | ⭐ 9.0/10 | Denis Villeneuve | Epic!</p>
+                            <div class="card-price">BEPUL <small>tomosha</small></div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); alert('▶️ Kino boshlandi!')">▶️ Tomosha Qilish</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mega-card" onclick="showMovieModal('movie4')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=800&h=500&fit=crop" alt="Kino">
+                            <div class="card-badge" style="background: var(--pink);">❤️ Komediya</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Barbie</h3>
+                            <p class="card-desc">😄 Komediya/Fantaziya | ⏱ 2 soat | ⭐ 8.2/10 | Greta Gerwig | Kulgu!</p>
+                            <div class="card-price">BEPUL <small>tomosha</small></div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); alert('▶️ Kino boshlandi!')">▶️ Tomosha Qilish</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mega-card" onclick="showMovieModal('movie5')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&h=500&fit=crop" alt="Kino">
+                            <div class="card-badge" style="background: var(--orange);">🎭 Drama</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">The Whale</h3>
+                            <p class="card-desc">🎭 Drama/Hayotiy | ⏱ 2 soat | ⭐ 8.7/10 | Brendan Fraser | Oscar 2024</p>
+                            <div class="card-price">BEPUL <small>tomosha</small></div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); alert('▶️ Kino boshlandi!')">▶️ Tomosha Qilish</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mega-card" onclick="showMovieModal('movie6')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=800&h=500&fit=crop" alt="Kino">
+                            <div class="card-badge" style="background: var(--primary);">🦸 Marvel</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Guardians Galaxy Vol.3</h3>
+                            <p class="card-desc">🦸 Superhero/Aksiya | ⏱ 2.5 soat | ⭐ 8.6/10 | Marvel | Ajoyib!</p>
+                            <div class="card-price">BEPUL <small>tomosha</small></div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); alert('▶️ Kino boshlandi!')">▶️ Tomosha Qilish</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-header" style="margin-top: 5rem;">
+                    <div class="section-badge">📺 SERIALLAR</div>
+                    <h2 class="section-title">Top Seriallar</h2>
+                    <p class="section-subtitle">Eng ko'p tomosha qilingan seriallar</p>
+                </div>
+
+                <div class="cards-grid">
+                    <div class="mega-card" onclick="showMovieModal('series1')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?w=800&h=500&fit=crop" alt="Serial">
+                            <div class="card-badge" style="background: var(--red);">🔥 Hit</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Game of Thrones</h3>
+                            <p class="card-desc">⚔️ Fantaziya/Drama | 📺 8 sezon, 73 qism | ⭐ 9.2/10 | HBO | Legendary!</p>
+                            <div class="card-price">BEPUL <small>tomosha</small></div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); alert('▶️ Serial boshlandi!')">▶️ Tomosha Qilish</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mega-card" onclick="showMovieModal('series2')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=800&h=500&fit=crop" alt="Serial">
+                            <div class="card-badge" style="background: var(--blue);">💼 Thriller</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Breaking Bad</h3>
+                            <p class="card-desc">💊 Thriller/Drama | 📺 5 sezon, 62 qism | ⭐ 9.5/10 | Masterpiece!</p>
+                            <div class="card-price">BEPUL <small>tomosha</small></div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); alert('▶️ Serial boshlandi!')">▶️ Tomosha Qilish</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mega-card" onclick="showMovieModal('series3')">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1579373903781-fd5c0c30c4cd?w=800&h=500&fit=crop" alt="Serial">
+                            <div class="card-badge" style="background: var(--purple);">🎭 Drama</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Stranger Things</h3>
+                            <p class="card-desc">👻 Sci-Fi/Horror | 📺 4 sezon, 34 qism | ⭐ 8.8/10 | Netflix | Qo'rqinchli!</p>
+                            <div class="card-price">BEPUL <small>tomosha</small></div>
+                            <div class="card-actions">
+                                <button class="card-btn card-btn-primary" onclick="event.stopPropagation(); alert('▶️ Serial boshlandi!')">▶️ Tomosha Qilish</button>
+                                <button class="card-btn card-btn-outline">📝 Batafsil</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-header" style="margin-top: 5rem;">
+                    <div class="section-badge">🎬 JANRLAR</div>
+                    <h2 class="section-title">Barcha Janrlar</h2>
+                    <p class="section-subtitle">O'zingizga yoqqan janrni tanlang</p>
+                </div>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 3rem;">
+                    <div style="background: linear-gradient(135deg, var(--red), var(--orange)); padding: 3rem 2rem; border-radius: 25px; text-align: center; color: white; cursor: pointer; transition: all 0.3s;" onclick="alert('💥 Aksiya kinolar ochilmoqda...')">
+                        <div style="font-size: 4rem; margin-bottom: 1rem;">💥</div>
+                        <h3 style="font-size: 1.8rem; margin-bottom: 0.5rem;">Aksiya</h3>
+                        <p style="opacity: 0.9;">85+ kino</p>
+                    </div>
+                    <div style="background: linear-gradient(135deg, var(--pink), var(--purple)); padding: 3rem 2rem; border-radius: 25px; text-align: center; color: white; cursor: pointer; transition: all 0.3s;" onclick="alert('😄 Komediya kinolar ochilmoqda...')">
+                        <div style="font-size: 4rem; margin-bottom: 1rem;">😄</div>
+                        <h3 style="font-size: 1.8rem; margin-bottom: 0.5rem;">Komediya</h3>
+                        <p style="opacity: 0.9;">70+ kino</p>
+                    </div>
+                    <div style="background: linear-gradient(135deg, var(--blue), var(--accent)); padding: 3rem 2rem; border-radius: 25px; text-align: center; color: white; cursor: pointer; transition: all 0.3s;" onclick="alert('🚀 Fantastika kinolar ochilmoqda...')">
+                        <div style="font-size: 4rem; margin-bottom: 1rem;">🚀</div>
+                        <h3 style="font-size: 1.8rem; margin-bottom: 0.5rem;">Fantastika</h3>
+                        <p style="opacity: 0.9;">90+ kino</p>
+                    </div>
+                    <div style="background: linear-gradient(135deg, var(--orange), var(--gold)); padding: 3rem 2rem; border-radius: 25px; text-align: center; color: white; cursor: pointer; transition: all 0.3s;" onclick="alert('😱 Horror kinolar ochilmoqda...')">
+                        <div style="font-size: 4rem; margin-bottom: 1rem;">😱</div>
+                        <h3 style="font-size: 1.8rem; margin-bottom: 0.5rem;">Horror</h3>
+                        <p style="opacity: 0.9;">65+ kino</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div id="staff" class="page-section">
+        <div class="page-header">
+            <h1>👔 Xodimlar</h1>
+            <p>Professional jamoa</p>
+        </div>
+        <section class="content-section">
+            <div class="container">
+                <h2 style="text-align: center; margin-bottom: 2rem;">Sizning xizmatingizda!</h2>
+            </div>
+        </section>
+    </div>
+
+    <div id="contact" class="page-section">
+        <div class="page-header">
+            <h1>📞 Aloqa</h1>
+            <p>Biz bilan bog'laning</p>
+        </div>
+        <section class="content-section">
+            <div class="container">
+                <div style="text-align: center;">
+                    <h2 style="margin-bottom: 2rem;">Biz Bilan Bog'laning!</h2>
+                    <p style="font-size: 1.2rem; margin-bottom: 1rem;">📞 +998 77 777 77 77</p>
+                    <p style="font-size: 1.2rem; margin-bottom: 1rem;">📧 alishermahmudxojayev3@gmail.com</p>
+                    <p style="font-size: 1.2rem;">📍 Toshkent sh., Amir Temur 108</p>
+                </div>
+            </div>
+        </section>
+    </div>
+    <footer class="mega-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Express Bus</h4>
+                    <p style="color: rgba(255,255,255,0.8); line-height: 1.8;">
+                        O'zbekistonning №1 bus xizmati. 2010 yildan beri 10 million+ yo'lovchiga xizmat.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Sahifalar</h4>
+                    <ul>
+                        <li><a onclick="showPage('home')">Bosh Sahifa</a></li>
+                        <li><a onclick="showPage('routes')">Yo'nalishlar</a></li>
+                        <li><a onclick="showPage('buses')">Avtobuslar</a></li>
+                        <li><a onclick="showPage('food')">Ovqat</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ko'proq</h4>
+                    <ul>
+                        <li><a onclick="showPage('books')">Kitoblar</a></li>
+                        <li><a onclick="showPage('movies')">Kinolar</a></li>
+                        <li><a onclick="showPage('staff')">Xodimlar</a></li>
+                        <li><a onclick="showPage('contact')">Aloqa</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Aloqa</h4>
+                    <ul>
+                        <li style="color: rgba(255,255,255,0.8);">📞 +998 77 777 77 77</li>
+                        <li style="color: rgba(255,255,255,0.8);">📧 info@expressbus.uz</li>
+                        <li style="color: rgba(255,255,255,0.8);">📍 Toshkent, Amir Temur 108</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Express Bus. Made with ❤️ in Uzbekistan 🇺🇿</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FOOD MODAL -->
+    <div id="foodModal" class="mega-modal">
+        <div class="modal-overlay" onclick="closeFoodModal()"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <img id="modalImage" src="" alt="">
+                <button class="modal-close" onclick="closeFoodModal()">✕</button>
+            </div>
+            <div class="modal-body">
+                <h2 class="modal-title" id="modalTitle"></h2>
+                <div class="modal-info">
+                    <div class="info-item">
+                        <div class="info-icon">⏱️</div>
+                        <div class="info-value">15 daq</div>
+                        <div class="info-label">Tayyorlanish</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">🍽️</div>
+                        <div class="info-value">500g</div>
+                        <div class="info-label">Porsiya</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">🔥</div>
+                        <div class="info-value">450</div>
+                        <div class="info-label">Kaloriya</div>
+                    </div>
+                </div>
+                <p class="modal-description" id="modalDesc"></p>
+                <div class="modal-price">
+                    <div>
+                        <div style="color: var(--text-light); margin-bottom: 0.5rem;">Narxi:</div>
+                        <div class="price-value" id="modalPrice"></div>
+                    </div>
+                    <button class="mega-btn" onclick="addToCartFromModal()">🛒 Savatga Qo'shish</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="giftModal" class="mega-modal">
+        <div class="modal-overlay" onclick="closeGift()"></div>
+        <div class="gift-content">
+            <button class="modal-close" onclick="closeGift()">✕</button>
+            <h2>🎉 TABRIKLAYMIZ!</h2>
+            <p style="font-size: 1.3rem; margin-bottom: 1.5rem;">Siz sovg'a yutdingiz!</p>
+            <div class="gift-amount" id="giftAmount">0 so'm</div>
+            <p style="font-size: 1.1rem; color: var(--text-light); margin-bottom: 2rem;">
+                Bu bonus hisobingizga qo'shildi!
+            </p>
+            <button class="mega-btn" onclick="closeGift()" style="width: 100%;">🎁 Rahmat!</button>
+        </div>
+    </div>
+
+    <div id="loginModal" class="mega-modal">
+        <div class="modal-overlay" onclick="closeLogin()"></div>
+        <div class="modal-content" style="max-width: 500px;">
+            <div class="modal-body">
+                <button class="modal-close" onclick="closeLogin()" style="position: absolute; top: 20px; right: 20px;">✕</button>
+                <h2 class="modal-title">👋 Xush Kelibsiz!</h2>
+                <p style="text-align: center; color: var(--text-light); margin-bottom: 2rem;">Hisobingizga kiring</p>
+                <form onsubmit="login(event)" style="display: flex; flex-direction: column; gap: 1.5rem;">
+                    <div>
+                        <label style="display: block; font-weight: 700; margin-bottom: 0.5rem;">📱 Telefon</label>
+                        <input type="tel" placeholder="+998 77 777 77 77" required style="width: 100%; padding: 14px 18px; border: 2px solid #e0e0e0; border-radius: 15px; font-size: 1rem;">
+                    </div>
+                    <div>
+                        <label style="display: block; font-weight: 700; margin-bottom: 0.5rem;">🔒 Parol</label>
+                        <input type="password" placeholder="••••••••" required style="width: 100%; padding: 14px 18px; border: 2px solid #e0e0e0; border-radius: 15px; font-size: 1rem;">
+                    </div>
+                    <button type="submit" class="mega-btn" style="width: 100%; padding: 16px;">🚀 Kirish</button>
+                </form>
+                <p style="text-align: center; margin-top: 1.5rem; color: var(--text-light);">
+                    Hisobingiz yo'qmi? <a href="#" onclick="event.preventDefault(); alert('Ro\'yxatdan o\'tish sahifasi ochiladi!')" style="color: var(--primary); font-weight: 800;">Ro'yxatdan o'ting</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                document.querySelector('.mega-loader').style.display = 'none';
+            }, 2500);
+        });
+
+        // NAVIGATION
+        function showPage(pageId) {
+            document.querySelectorAll('.page-section').forEach(page => {
+                page.classList.remove('active');
+            });
+            document.getElementById(pageId).classList.add('active');
+            
+            document.querySelectorAll('.mega-menu li a').forEach(link => {
+                link.classList.remove('active');
+            });
+            
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            
+            if (window.innerWidth < 968) {
+                toggleMenu();
+            }
+        }
+
+        function toggleMenu() {
+            document.querySelector('.mega-menu').classList.toggle('active');
+        }
+        const foodData = {
+            osh: {
+                title: "O'zbekcha Palov",
+                image: "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=1200&h=600&fit=crop",
+                price: "28,000",
+                name: "Palov",
+                amount: 28000,
+                desc: "Eng mazali milliy taom! Qo'y go'shti, sabzi, piyoz va maxsus ziravor aralashmasi. Har bir porsiya 500g. Issiq holda xizmat qilinadi."
+            },
+            burger: {
+                title: "Mega Burger Set",
+                image: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1200&h=600&fit=crop",
+                price: "24,000",
+                name: "Burger Set",
+                amount: 24000,
+                desc: "Katta burger + kartoshka fri + kola. Tovuq yoki mol go'shti. Tez tayyorlanadi!"
+            },
+            pizza: {
+                title: "Pizza 4 Pishloq",
+                image: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&h=600&fit=crop",
+                price: "42,000",
+                name: "Pizza",
+                amount: 42000,
+                desc: "Mozzarella, cheddar, parmesan va gorgonzola. 35sm, 8 bo'lak. 4-5 kishilik."
+            },
+            salad: {
+                title: "Sezar Salat",
+                image: "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1200&h=600&fit=crop",
+                price: "22,000",
+                name: "Sezar Salat",
+                amount: 22000,
+                desc: "Tovuq filesi, yangi ko'kat, pomidor, maxsus sous. Sog'lom va to'yimli."
+            },
+            sushi: {
+                title: "Sushi Set Premium",
+                image: "https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=1200&h=600&fit=crop",
+                price: "65,000",
+                name: "Sushi Set",
+                amount: 65000,
+                desc: "24 dona turli xil sushi. Yangi tayyorlangan. Imbir, vasabi va sous bilan."
+            },
+            shashlik: {
+                title: "Qo'y Shashlig'i",
+                image: "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=1200&h=600&fit=crop",
+                price: "35,000",
+                name: "Shashlik",
+                amount: 35000,
+                desc: "Yangi qo'y go'shtidan tayyorlangan. 4 ta shish. Non va salat bilan."
+            }
+        };
+
+        let currentFood = null;
+
+        function showFoodModal(foodId) {
+            currentFood = foodData[foodId];
+            document.getElementById('modalTitle').textContent = currentFood.title;
+            document.getElementById('modalImage').src = currentFood.image;
+            document.getElementById('modalPrice').textContent = currentFood.price + ' so\'m';
+            document.getElementById('modalDesc').textContent = currentFood.desc;
+            document.getElementById('foodModal').style.display = 'flex';
+        }
+
+        function closeFoodModal() {
+            document.getElementById('foodModal').style.display = 'none';
+        }
+
+        function addToCart(name, price) {
+            alert(`✅ "${name}" savatga qo'shildi! Narxi: ${price.toLocaleString()} so'm`);
+        }
+
+        function addToCartFromModal() {
+            if (currentFood) {
+                addToCart(currentFood.name, currentFood.amount);
+                closeFoodModal();
+            }
+        }
+
+        function showBusModal(busId) {
+            alert(`🚌 Avtobus ma'lumotlari:\n\nBu yerda ${busId} haqida to'liq ma'lumot bo'ladi:\n- Texnik xususiyatlar\n- Qulayliklar\n- Narxlar\n- Rasmlar\n\nTez orada to'liq modal qo'shiladi!`);
+        }
+
+        function showBookModal(bookId) {
+            alert(`📖 Kitob ma'lumotlari:\n\nBu yerda ${bookId} haqida to'liq ma'lumot:\n- Muallif\n- Qisqacha mazmuni\n- Betlar soni\n- Reyting\n\nO'qishni boshlaysizmi?`);
+        }
+        function showMovieModal(movieId) {
+            alert(`🎬 Kino/Serial ma'lumotlari:\n\nBu yerda ${movieId} haqida:\n- Janr va davomiyligi\n- Aktyorlar\n- Syujet\n- Reyting\n\nTomosha qilishni boshlaysizmi?`);
+        }
+        const gifts = [5000, 10000, 15000, 20000, 25000, 30000, 50000, 75000, 100000];
+
+        function showGift() {
+            const randomGift = gifts[Math.floor(Math.random() * gifts.length)];
+            document.getElementById('giftAmount').textContent = randomGift.toLocaleString() + " so'm";
+            document.getElementById('giftModal').style.display = 'flex';
+        }
+
+        function closeGift() {
+            document.getElementById('giftModal').style.display = 'none';
+        }
+
+        // LOGIN
+        function openLogin() {
+            document.getElementById('loginModal').style.display = 'flex';
+        }
+
+        function closeLogin() {
+            document.getElementById('loginModal').style.display = 'none';
+        }
+
+        function login(e) {
+            e.preventDefault();
+            alert('✅ Muvaffaqiyatli kirdingiz! 20,000 so\'m bonus qo\'shildi! 🎉');
+            closeLogin();
+        }
+
+        // CLOSE MODALS
+        window.onclick = (e) => {
+            if (e.target.classList.contains('modal-overlay')) {
+                closeFoodModal();
+                closeGift();
+                closeLogin();
+            }
+        };
+
+        console.log('%c🚌 Express Bus', 'color: #00a86b; font-size: 24px; font-weight: bold;');
+    </script>
+</body>
+</html>
